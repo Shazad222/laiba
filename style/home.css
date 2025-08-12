@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+.navbar {
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  height: 60px;
+}
+.navbar .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+.navbar ul li {
+  margin: 0 12px;
+}
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1em;
+  transition: color 0.2s;
+}
+.navbar ul li a:hover {
+  color: #ff9800;
+}
+.navbar .auth-buttons button {
+  margin-left: 10px;
+  padding: 6px 16px;
+  border: none;
+  border-radius: 3px;
+  background: #ff9800;
+  color: #fff;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.navbar .auth-buttons button:hover {
+  background: #e68900;
+}
+.home-content {
+  max-width: 800px;
+  margin: 60px auto 0 auto;
+  background: #fff;
+  padding: 40px 32px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  text-align: center;
+}
+.home-content h1 {
+  font-size: 2.5em;
+  margin-bottom: 16px;
+}
+.home-content p {
+  font-size: 1.2em;
+  color: #555;
+}
